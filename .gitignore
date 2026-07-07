@@ -1,0 +1,18 @@
+# Dataset and local virtual environment are too large or machine-specific.
+data/
+env/
+
+
+# Python, notebook, and OS caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pycache/
+.matplotlib-cache/
+notebooks/.matplotlib-cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local editor files.
+.vscode/
+.idea/
