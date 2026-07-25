@@ -16,3 +16,6 @@ notebooks/.matplotlib-cache/
 # Local editor files.
 .vscode/
 .idea/
+
+#sqllite database files
+.db

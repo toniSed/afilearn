@@ -1,0 +1,35 @@
+{
+  "profile_id": "FFF-2013B-517269",
+  "student": {
+    "id_student": 517269,
+    "gender": "M",
+    "region": "Yorkshire Region",
+    "highest_education": "Lower Than A Level",
+    "imd_band": "0-10%",
+    "age_band": "35-55",
+    "disability": "Y"
+  },
+  "module_presentation": {
+    "code_module": "FFF",
+    "code_presentation": "2013B",
+    "module_presentation_length": 240
+  },
+  "registration": {
+    "date_registration": -15,
+    "date_unregistration": null
+  },
+  "assessment_summary": {
+    "submission_count": 12,
+    "average_score": 86.58,
+    "missing_score_count": 0
+  },
+  "vle_summary": {
+    "total_clicks": 21123,
+    "active_days": 212
+  },
+  "outcome": {
+    "final_result": "Pass",
+    "success_flag": true,
+    "withdrawn_flag": false
+  }
+}
