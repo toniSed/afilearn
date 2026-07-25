@@ -19,3 +19,4 @@ notebooks/.matplotlib-cache/
 
 #sqllite database files
 .db
+afilearn.db
